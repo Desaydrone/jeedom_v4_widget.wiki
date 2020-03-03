@@ -15,7 +15,17 @@ Pour l'installation des différents widget rien de plus simple, copier le code d
 
 ### Application d'un thème
 
-Sur un équipement, allez dans l'onglet commande
+* Sur un équipement, allez dans l'onglet commande
+
+![Onglet Commande](https://github.com/Desaydrone/jeedom_v4_widget/blob/master/widget_img/battery_state/aplication_theme.png)
+
+* Sur une commande cliquez sur l'engrenage de celle désirée (batterie, température ...)
+
+![Engrenage](https://github.com/Desaydrone/jeedom_v4_widget/blob/master/widget_img/battery_state/aplication_theme_01.png)
+
+* Pour l'édition de commande sélectionnez **Affichage** (1) et dans la section **widget** (2) choisissez celui que vous avez ajoutez dans la section **Custom** 
+
+![Etapes d'applications d'un thème](https://github.com/Desaydrone/jeedom_v4_widget/blob/master/widget_img/battery_state/aplication_theme_02.png)
 
 ### Les différents widgets : 
 
