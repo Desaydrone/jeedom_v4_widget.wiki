@@ -5,7 +5,7 @@ Pour l'installation des différents widget rien de plus simple, copier le code d
 * Sous-Type : binaire
 * Nom : le nom que vous voulez lui donner. 
 
-###Visuel
+### Visuel
 
 Lorsque la pastille est rouge celle-ci clignote: 
 
