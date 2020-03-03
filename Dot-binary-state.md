@@ -1,0 +1,1 @@
+# Dot binary state
