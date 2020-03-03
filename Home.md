@@ -13,6 +13,8 @@ Pour l'installation des différents widget rien de plus simple, copier le code d
 
 ### Application d'un thème
 
+### Les différents widgets : 
+
 1. [Battery State](https://github.com/Desaydrone/jeedom_v4_widget/wiki/Battery-State) (état de batterie)
 1. Temp State (état température)
 
