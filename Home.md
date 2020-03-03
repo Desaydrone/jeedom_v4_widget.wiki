@@ -10,6 +10,7 @@ Les différents widgets sont disponibles ici : https://github.com/Desaydrone/jee
 
 1. [Battery State](https://github.com/Desaydrone/jeedom_v4_widget/wiki/Battery-State) (état de batterie)
 1. [Presence State](https://github.com/Desaydrone/jeedom_v4_widget/wiki/Presence-State) (état de présence)
+1. [Dot Binary State](https://github.com/Desaydrone/jeedom_v4_widget/wiki/Dot-binary-state) (point rouge ou vert en fonction d'un résultat binaire)
 1. Temp State (état température)
 
 
