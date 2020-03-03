@@ -2,7 +2,7 @@ Pour l'installation des différents widget rien de plus simple, copier le code d
 
 * Version : Dashboard
 * Type : Info
-* Sous-Type : Numérique
+* Sous-Type : binaire
 * Nom : le nom que vous voulez lui donner. 
 
 ###Visuel
