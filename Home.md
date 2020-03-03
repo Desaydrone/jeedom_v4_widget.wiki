@@ -6,6 +6,13 @@ Pour chaque widget vous trouvez une petite explication sur l'installation et le 
 
 Les différents widgets sont disponibles ici : https://github.com/Desaydrone/jeedom_v4_widget/tree/master/dashboard
 
+#### Visuel et méthode de création des widgets
+
+1. [Battery State](https://github.com/Desaydrone/jeedom_v4_widget/wiki/Battery-State) (état de batterie)
+1. [Presence State](https://github.com/Desaydrone/jeedom_v4_widget/wiki/Presence-State) (état de présence)
+1. Temp State (état température)
+
+
 ### Application d'un thème
 
 * Sur un équipement, allez dans l'onglet commande
@@ -20,10 +27,5 @@ Les différents widgets sont disponibles ici : https://github.com/Desaydrone/jee
 
 ![Etapes d'applications d'un thème](https://github.com/Desaydrone/jeedom_v4_widget/blob/master/widget_img/battery_state/aplication_theme_02.png)
 
-### Les différents widgets : 
-
-1. [Battery State](https://github.com/Desaydrone/jeedom_v4_widget/wiki/Battery-State) (état de batterie)
-1. [Presence State](https://github.com/Desaydrone/jeedom_v4_widget/wiki/Presence-State) (état de présence)
-1. Temp State (état température)
 
 
