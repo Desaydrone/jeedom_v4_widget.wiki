@@ -1,4 +1,3 @@
-# hop
 
 
 * Apparence sur le thème Light et Legacy
