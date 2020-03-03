@@ -4,6 +4,8 @@ Pour chaque widget vous trouvez une petite explication sur l'installation et le 
 
 ### Installation
 
+Les différents widgets sont disponibles ici : https://github.com/Desaydrone/jeedom_v4_widget/tree/master/dashboard
+
 Pour l'installation des différents widget rien de plus simple, copier le code du widget et ensuite dans jeedom via le menu outils -> widget vous cliquez sur l'icone **code** ensuite sur **nouveau** dans les champs vous choisissez :
 
 * Version : Dashboard
