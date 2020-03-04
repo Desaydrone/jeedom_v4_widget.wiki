@@ -9,16 +9,16 @@ Pour l'installation des différents widget rien de plus simple, copier le code d
 
 Si vous constatez un décalage du cercle central il faudra dans le code du widget modifier dans cette partie 👍 
 
-`
-	.led_cercle#id# .spot#id# {
-		border-radius: 50%;
-		width: 75%;
-		height: 75%;
-      	margin: auto;
-		background-color: var(--couleuractualisee#id#);
-      
-	}
-`
+```
+   .led_cercle#id# .spot#id# {
+      border-radius: 50%;
+      width: 90%;
+      height: 90%;
+      margin: auto;
+      background-color: var(--couleuractualisee#id#);
+   }
+```
+Les informations **width** et **height**
 
 ### Visuel
 
