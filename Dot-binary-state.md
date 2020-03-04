@@ -18,7 +18,7 @@ Si vous constatez un décalage du cercle central il faudra dans le code du widge
       background-color: var(--couleuractualisee#id#);
    }
 ```
-Les informations **width** et **height**
+Les informations **width** et **height** en augmentant ou diminuant le pourcentage.
 
 ### Visuel
 
