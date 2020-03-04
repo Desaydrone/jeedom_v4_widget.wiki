@@ -1,9 +1,6 @@
-Pour l'installation des différents widget rien de plus simple, copier le code du widget et ensuite dans jeedom via le menu outils -> widget vous cliquez sur l'icone **code** ensuite sur **nouveau** dans les champs vous choisissez :
-
-* Version : Dashboard
-* Type : Info
-* Sous-Type : Numérique
-* Nom : le nom que vous voulez lui donner. 
+Pour l'installation des différents widget rien de plus simple, importer le fichier dont vous avez besoin (ou les deux):
+[Progress bar](https://github.com/Desaydrone/jeedom_v4_widget/blob/master/dashboard/progress_bar.json)
+[Progress bar ivnersée](https://github.com/Desaydrone/jeedom_v4_widget/blob/master/dashboard/progress_bar_inverse.json)
 
 ### Visuel des différents états d'une progress bar
 
