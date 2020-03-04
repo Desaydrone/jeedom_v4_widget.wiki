@@ -5,6 +5,21 @@ Pour l'installation des différents widget rien de plus simple, copier le code d
 * Sous-Type : binaire
 * Nom : le nom que vous voulez lui donner. 
 
+**ATTENTION**
+
+Si vous constatez un décalage du cercle central il faudra dans le code du widget modifier dans cette partie 👍 
+
+`
+	.led_cercle#id# .spot#id# {
+		border-radius: 50%;
+		width: 75%;
+		height: 75%;
+      	margin: auto;
+		background-color: var(--couleuractualisee#id#);
+      
+	}
+`
+
 ### Visuel
 
 Lorsque la pastille est rouge celle-ci clignote: 
