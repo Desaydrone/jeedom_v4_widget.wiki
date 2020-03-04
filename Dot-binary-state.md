@@ -7,7 +7,7 @@ Pour l'installation des différents widget rien de plus simple, copier le code d
 
 **ATTENTION**
 
-Si vous constatez un décalage du cercle central il faudra dans le code du widget modifier dans cette partie 👍 
+Si vous constatez un décalage du cercle central il faudra dans le code du widget modifier dans cette partie.
 
 ```
    .led_cercle#id# .spot#id# {
