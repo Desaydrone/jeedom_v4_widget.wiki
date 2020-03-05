@@ -30,3 +30,11 @@ Version inversée
 ![Progress Bar](https://github.com/Desaydrone/jeedom_v4_widget/blob/master/widget_img/progress_bar/progress_bar_04_invert.png)
 
 ![Progress Bar](https://github.com/Desaydrone/jeedom_v4_widget/blob/master/widget_img/progress_bar/progress_bar_05_invert.png)
+
+### Version vertical :
+
+![Progress bar vertical](https://github.com/Desaydrone/jeedom_v4_widget/blob/master/widget_img/progress_bar_vertical/progress_bar_vertical_invert_01.png)
+![Progress bar vertical](https://github.com/Desaydrone/jeedom_v4_widget/blob/master/widget_img/progress_bar_vertical/progress_bar_vertical_invert_02.png)
+![Progress bar vertical](https://github.com/Desaydrone/jeedom_v4_widget/blob/master/widget_img/progress_bar_vertical/progress_bar_vertical_invert_03.png)
+![Progress bar vertical](https://github.com/Desaydrone/jeedom_v4_widget/blob/master/widget_img/progress_bar_vertical/progress_bar_vertical_invert_04.png)
+![Progress bar vertical](https://github.com/Desaydrone/jeedom_v4_widget/blob/master/widget_img/progress_bar_vertical/progress_bar_vertical_invert_05.png)
