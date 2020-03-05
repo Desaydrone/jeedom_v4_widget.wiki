@@ -1,8 +1,12 @@
-Pour l'installation des différents widget rien de plus simple, importer le fichier dont vous avez besoin (ou les deux):
+Pour l'installation des différents widget rien de plus simple, importer le / les fichier(s) dont vous avez besoin
 
 [Progress bar rouge vers vert](https://github.com/Desaydrone/jeedom_v4_widget/blob/master/dashboard/progress_bar.json)
 
 [Progress bar inversée vert vers rouge](https://github.com/Desaydrone/jeedom_v4_widget/blob/master/dashboard/progress_bar_inverse.json)
+
+[Progress bar vertical](https://github.com/Desaydrone/jeedom_v4_widget/blob/master/dashboard/progress_bar_vertical.json)
+
+[Progress bar vertical inversée](https://github.com/Desaydrone/jeedom_v4_widget/blob/master/dashboard/progress_bar_vertical_inverse.json)
 
 ### Visuel des différents états d'une progress bar
 
