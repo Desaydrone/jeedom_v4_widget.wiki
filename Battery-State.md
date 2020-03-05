@@ -14,15 +14,15 @@ Un paramétrage minimum est possible en début de script vous pouvez modifier de
 Vous pouvez également modifier les couleurs assez facilement dans la section suivante, 
 
 ```
-  		:root {
-        	--warn: #efaf13; 
-          	--alertniveau: #da3037;
-          	--vert: #30b455;
-          	--noir: #000000;
-          	--gris: #838383;
-          	--blanc: #ffffff;
-          	--lightning-size: 18px;
-		}
+ :root {
+        --warn: #efaf13; 
+          --alertniveau: #da3037;
+          --vert: #30b455;
+          --noir: #000000;
+          --gris: #838383;
+          --blanc: #ffffff;
+          --lightning-size: 18px;
+}
 ```
 
 
