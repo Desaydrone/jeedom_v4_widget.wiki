@@ -5,12 +5,10 @@ Pour l'installation des différents widget rien de plus simple, copier le code d
 * Sous-Type : Numérique
 * Nom : le nom que vous voulez lui donner. 
 
-Un paramétrage minimum est possible en début de script vous pouvez modifier deux valeurs, celles-ci sont les bornes afin de définir quand l'affichage passe en rouge et quand il passe en orange.
+Pour configurer les niveaux d'alerte et de warning des batteries, vous devez lef aire via les paramètres de jeedom
 
-```
-    var niv_alert = 16; //Valeur rouge
-    var niv_warm = 32; // Valeur orange
-```
+![Parametre niveau batterie jeedom](https://github.com/Desaydrone/jeedom_v4_widget/blob/master/widget_img/battery_state/config_jeedom_battery.png)
+
 Vous pouvez également modifier les couleurs assez facilement dans la section suivante, 
 
 ```
