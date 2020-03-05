@@ -5,6 +5,27 @@ Pour l'installation des différents widget rien de plus simple, copier le code d
 * Sous-Type : Numérique
 * Nom : le nom que vous voulez lui donner. 
 
+Un paramétrage minimum est possible en début de script vous pouvez modifier deux valeurs, celles-ci sont les bornes afin de définir quand l'affichage passe en rouge et quand il passe en orange.
+
+```
+    var niv_alert = 16; //Valeur rouge
+    var niv_warm = 32; // Valeur orange
+```
+Vous pouvez également modifier les couleurs assez facilement dans la section suivante, 
+
+```
+  		:root {
+        	--warn: #efaf13; 
+          	--alertniveau: #da3037;
+          	--vert: #30b455;
+          	--noir: #000000;
+          	--gris: #838383;
+          	--blanc: #ffffff;
+          	--lightning-size: 18px;
+		}
+```
+
+
 ### Visuel des différents états d'une batterie 
 
 * Visuel sur le thème light et légacy :
