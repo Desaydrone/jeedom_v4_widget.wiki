@@ -1,8 +1,13 @@
 Les progress bar sont paramétrables et peuvent avoir 3 apparences, horizontal, vertical et en cercle. Elle peuvent servir à la fois pour des valeurs en pourcentage, mais également pour des valeurs numérique.
 
-Sans paramètre le widget sera de forme circulaire, prendre en compte l'unité, si c'est un % ou dans le cas contraire si c'est un numérique.
+Les paramètres sont les suivants : 
+``
+type prend comme valeur : horizontal, vertical ou cercle (valeur par defaut)
+inverser prend comme valeur 1 ou 0
+``
 
-
+**type** fera changer l’apparence du widget pour une barre horizontal, vertical ou un cercle
+**inverser** fera changer l'ordre de l'évolution des couleurs par défaut de rouge pour la valeur la plus petite à vert pour la plus grand. Si la valeur d'**inverser** est à 1 alors les couleurs irons de vert pour la plus petite à rouge pour la plus grande
 
 
 
