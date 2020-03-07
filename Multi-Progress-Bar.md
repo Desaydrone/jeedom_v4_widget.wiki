@@ -16,5 +16,9 @@ inverser prend comme valeur 1 ou 0
 1. Assignez ensuite le widget au commande désirée et attribuez les _paramètres optionnels widget_ désiré
 ![Paramètre du widget](https://github.com/Desaydrone/jeedom_v4_widget/blob/master/widget_img/multi_progress_bar/multi_progress_bar_parametre.png)
 
+### Visuel des widgets
+
+![Visuel des widgets](https://github.com/Desaydrone/jeedom_v4_widget/blob/master/widget_img/multi_progress_bar/multi_progress_bar.png)
+
 
 
