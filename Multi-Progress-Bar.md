@@ -3,6 +3,7 @@ Les progress bar sont paramétrables et peuvent avoir 3 apparences, horizontal, 
 ### Paramètres sont les suivants : 
 ``
 type prend comme valeur : horizontal, vertical ou cercle (valeur par defaut)
+
 inverser prend comme valeur 1 ou 0
 ``
 
