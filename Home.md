@@ -15,7 +15,7 @@ Les différents widgets sont disponibles ici : https://github.com/Desaydrone/jee
 1. Temp State (état température)
 
 
-### Application d'un thème
+### Application d'un widget
 
 * Sur un équipement, allez dans l'onglet commande
 
