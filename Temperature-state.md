@@ -4,3 +4,7 @@ Pour l'installation des différents widget rien de plus simple, copier le code d
 * Type : Info
 * Sous-Type : numerique
 * Nom : le nom que vous voulez lui donner. 
+
+
+## Visuel
+![Visuel animé du widget dark theme](https://github.com/Desaydrone/jeedom_v4_widget/blob/master/widget_img/temperature_state/2020-03-14_19h57_25.gif)
