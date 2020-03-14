@@ -17,4 +17,4 @@ valmax    Valeur maximum retournée par la commande (par défaut celle fournie p
 ```
 
 ## Visuel
-![Visuel animé du widget dark theme](https://github.com/Desaydrone/jeedom_v4_widget/blob/master/widget_img/temperature_state/2020-03-14_19h57_25.gif)
+![Visuel animé du widget dark theme](https://github.com/Desaydrone/jeedom_v4_widget/blob/master/widget_img/temperature_state/2020-03-14_19h57_25.gif) ![Visuel animé du widget light theme](https://github.com/Desaydrone/jeedom_v4_widget/blob/master/widget_img/temperature_state/2020-03-14_20h03_32.gif)
