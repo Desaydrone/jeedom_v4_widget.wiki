@@ -5,6 +5,10 @@ Pour l'installation des différents widget rien de plus simple, copier le code d
 * Sous-Type : numerique
 * Nom : le nom que vous voulez lui donner. 
 
+## Le code 
+
+Est disponible dans le [repository](https://github.com/Desaydrone/jeedom_v4_widget/blob/master/dashboard/tarlak_temp_state.html)
+
 ## Paramètres
 Ce widget est paramétrable en voici les différents options 
 
