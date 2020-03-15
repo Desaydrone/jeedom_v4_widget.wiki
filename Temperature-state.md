@@ -16,8 +16,6 @@ Ce widget est paramétrable en voici les différents options
 nom       Nom personalisé du widget (par défaut le nom de la commande)
 couleurch Couleur pour les température chaude (par defaut #fc0303)
 couleurfr Couleur pour les température froide (par defaut #6ecfff)
-valmin    Valeur minimum retournée par la commande (par defaut celle fournie par jeedom si elle est renseignée)
-valmax    Valeur maximum retournée par la commande (par défaut celle fournie par jeedom si elle est renseignée)
 ```
 
 ## Visuel
