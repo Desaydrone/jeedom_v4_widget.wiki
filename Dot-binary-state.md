@@ -5,7 +5,9 @@ Pour l'installation des différents widget rien de plus simple, copier le code d
 * Sous-Type : binaire
 * Nom : le nom que vous voulez lui donner. 
 
+### Le fichier
 
+[Le contenu du widget](https://github.com/Desaydrone/jeedom_v4_widget/blob/master/dashboard/tarlak_dot_binary_state.html)
 
 ### Visuel
 
