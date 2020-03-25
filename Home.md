@@ -12,7 +12,7 @@ Les différents widgets sont disponibles ici : https://github.com/Desaydrone/jee
 1. [Presence State](https://github.com/Desaydrone/jeedom_v4_widget/wiki/Presence-State) (état de présence)
 1. [Dot Binary State](https://github.com/Desaydrone/jeedom_v4_widget/wiki/Dot-binary-state) (point rouge ou vert en fonction d'un résultat binaire)
 1. [Multi Progress Bar](https://github.com/Desaydrone/jeedom_v4_widget/wiki/Multi-Progress-Bar) (3 progress bar différentes dans un même widget)
-1. Temp State (état température)
+1. [Temp State](https://github.com/Desaydrone/jeedom_v4_widget/wiki/Temperature-state) (état température)
 
 
 ### Application d'un widget
