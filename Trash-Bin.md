@@ -11,12 +11,19 @@ Pour l'installation des différents widget rien de plus simple, copier le code d
 
 ### Visuel
 
-#### exemple de couleur
+#### Exemple de couleur
 Poubelle Jaune
 couleurp : #E8C534
 couleurtp : #D19D29
+
+![Poubelle Jaune](https://github.com/Desaydrone/jeedom_v4_widget/blob/master/widget_img/trash_bin/poubelle_pleine_jaune.png)
 
 Poubelle Marron 
 couleurp : #5F4427
 coueurtp : #6F5640
 
+![Poubelle Marron](https://github.com/Desaydrone/jeedom_v4_widget/blob/master/widget_img/trash_bin/poubelle_pleine_marron.png)
+
+#### Exemple de taille
+
+![100px par defaut](https://github.com/Desaydrone/jeedom_v4_widget/blob/master/widget_img/trash_bin/poubelle_100px.png)
