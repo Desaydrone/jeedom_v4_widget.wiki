@@ -34,7 +34,7 @@ Pour les couleurs vides vous pouvez mettre  **transparent** si vous ne voulez pa
 
 ### Visuel
 
-#### Exemple de couleur
+_Exemple de couleur_
 
 **Poubelle Jaune**
 
