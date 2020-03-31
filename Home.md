@@ -13,7 +13,7 @@ Les différents widgets sont disponibles ici : https://github.com/Desaydrone/jee
 1. [Dot Binary State](https://github.com/Desaydrone/jeedom_v4_widget/wiki/Dot-binary-state) (point rouge ou vert en fonction d'un résultat binaire)
 1. [Multi Progress Bar](https://github.com/Desaydrone/jeedom_v4_widget/wiki/Multi-Progress-Bar) (3 progress bar différentes dans un même widget)
 1. [Temp State](https://github.com/Desaydrone/jeedom_v4_widget/wiki/Temperature-state) (état température)
-1. [https://github.com/Desaydrone/jeedom_v4_widget/wiki/Trash-Bin](Trash Bin) 
+1. [Trash Bin](https://github.com/Desaydrone/jeedom_v4_widget/wiki/Trash-Bin) (pour la gestion de vos poubelles)
 
 
 ### Application d'un widget
