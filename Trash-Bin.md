@@ -36,7 +36,7 @@ Pour les couleurs vides vous pouvez mettre  **transparent** si vous ne voulez pa
 
 #### Exemple de couleur
 
-Poubelle Jaune
+**Poubelle Jaune**
 
 ```
 couleurp : #E8C534
@@ -45,7 +45,7 @@ couleurtp : #D19D29
 
 ![Poubelle Jaune](https://github.com/Desaydrone/jeedom_v4_widget/blob/master/widget_img/trash_bin/poubelle_pleine_jaune.png)
 
-Poubelle Marron 
+**Poubelle Marron** 
 
 ```
 couleurp : #5F4427
@@ -54,7 +54,7 @@ coueurtp : #6F5640
 
 ![Poubelle Marron](https://github.com/Desaydrone/jeedom_v4_widget/blob/master/widget_img/trash_bin/poubelle_pleine_marron.png)
 
-Poubelle Rose
+**Poubelle Rose**
 
 ```
 couleurp : #AA7788
