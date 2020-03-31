@@ -41,6 +41,7 @@ coueurtp : #6F5640
 Poubelle Rose
 couleurp : #AA7788
 coueurtp : #AE929B
+
 ![Poubelle rose](https://github.com/Desaydrone/jeedom_v4_widget/blob/master/widget_img/trash_bin/poubelle_rose.png)
 
 #### Exemple de taille
