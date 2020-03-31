@@ -8,7 +8,7 @@ Pour l'installation des différents widget rien de plus simple, copier le code d
 ## Paramètres
 Ce widget est paramétrable en voici les différents options 
 
-```
+```css
 nom       Nom personnalisé du widget (par défaut le nom de la commande)
 taille    Taille en pixel (ex : 90)
 couleurp  Couleur de la poubelle quand elle est pleine / à sortir, par défaut : #017D37
@@ -18,7 +18,7 @@ couleurtv  Couleur des trait verticaux poubelle vide,  par défaut : #45484D
 ```
 
 #### Valeur des couleurs
-**Poubelle pleine** 
+**Poubelle pleine couleur par défaut** 
 
 ![Information des couleurs poubelle pleine](https://github.com/Desaydrone/jeedom_v4_widget/blob/master/widget_img/trash_bin/poubelle_pleine_couleur.png)
 
