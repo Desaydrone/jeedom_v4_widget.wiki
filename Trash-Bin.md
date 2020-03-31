@@ -11,6 +11,12 @@ Pour l'installation des différents widget rien de plus simple, copier le code d
 
 ### Visuel
 
-Lorsque la pastille est rouge celle-ci clignote: 
+exemple de couleur
+Poubelle Jaune
+couleurp : #E8C534
+couleurtp : #D19D29
 
-![Visuel des dots en action](https://github.com/Desaydrone/jeedom_v4_widget/blob/master/widget_img/dot_binary_state/2020-03-03_17h21_42.gif)
+Poubelle Marron 
+couleurp : 
+coueurtp :
+
