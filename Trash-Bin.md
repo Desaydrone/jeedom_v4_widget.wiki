@@ -26,4 +26,4 @@ coueurtp : #6F5640
 
 #### Exemple de taille
 
-![100px par defaut](https://github.com/Desaydrone/jeedom_v4_widget/blob/master/widget_img/trash_bin/poubelle_100px.png)
+![100px par defaut](https://github.com/Desaydrone/jeedom_v4_widget/blob/master/widget_img/trash_bin/poubelle_100px.png) ![250px](https://github.com/Desaydrone/jeedom_v4_widget/blob/master/widget_img/trash_bin/poubelle_250px.png) ![300px](https://github.com/Desaydrone/jeedom_v4_widget/blob/master/widget_img/trash_bin/poubelle_300px.png)
