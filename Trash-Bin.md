@@ -17,6 +17,15 @@ couleurtp  Couleur des trait verticaux poubelle pleine, par défaut : #05481F
 couleurtv  Couleur des trait verticaux poubelle vide,  par défaut : #45484D
 ```
 
+#### Valeur des couleurs
+**Poubelle pleine** 
+
+![Information des couleurs poubelle pleine](https://github.com/Desaydrone/jeedom_v4_widget/blob/master/widget_img/trash_bin/poubelle_pleine_couleur.png)
+
+**Poubelle vide**
+
+![Information des couleurs poubelle vide](https://github.com/Desaydrone/jeedom_v4_widget/blob/master/widget_img/trash_bin/poubelle_vide_couleur.png)
+
 Pour les couleurs vides vous pouvez mettre  **transparent** si vous ne voulez pas afficher de poubelle et uniquement l'afficher quand elle est pleine
 
 ### Le fichier
