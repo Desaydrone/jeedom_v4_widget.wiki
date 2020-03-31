@@ -21,7 +21,7 @@ Pour les couleurs vides vous pouvez mettre  **transparent** si vous ne voulez pa
 
 ### Le fichier
 
-[Le contenu du widget](h)
+[Le contenu du widget](https://github.com/Desaydrone/jeedom_v4_widget/blob/master/dashboard/tarlak_trash_bin.html)
 
 ### Visuel
 
