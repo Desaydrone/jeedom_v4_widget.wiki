@@ -11,12 +11,12 @@ Pour l'installation des différents widget rien de plus simple, copier le code d
 
 ### Visuel
 
-exemple de couleur
+#### exemple de couleur
 Poubelle Jaune
 couleurp : #E8C534
 couleurtp : #D19D29
 
 Poubelle Marron 
-couleurp : 
-coueurtp :
+couleurp : #5F4427
+coueurtp : #6F5640
 
