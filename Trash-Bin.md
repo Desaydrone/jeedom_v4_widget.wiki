@@ -32,7 +32,7 @@ Et dans un scenario il suffit de changer la valeur de votre virtuel
 
 ![Exemple de scenario](https://github.com/Desaydrone/jeedom_v4_widget/blob/master/widget_img/trash_bin/scenario.png)
 
-
+###Divers
 
 #### Couleur par défaut
 
