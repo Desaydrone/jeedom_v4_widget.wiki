@@ -14,6 +14,11 @@ taille    Taille en pixel (ex : 90)
 couleur   Définit les couleurs de chaque poubelle à séparer par des virgules (ex : #4E5156,#E8C534,#5F4427,#017D37)
 ```
 
+```css
+#4E5156
+#319119
+```
+
 Chaque couleur saisie en paramètre va définir le nombre de "status" de poubelle que vous pourrez avoir sur un widget, sachant que la première couleur correspond toujours à la valeur vide, voici un exemple 
 
 ![Exemple de liste de couleur et des valeurs](https://github.com/Desaydrone/jeedom_v4_widget/blob/master/widget_img/trash_bin/couleur_poubelle.png)
