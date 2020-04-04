@@ -2,7 +2,7 @@ Pour l'installation des différents widget rien de plus simple, copier le code d
 
 * Version : Dashboard
 * Type : Info
-* Sous-Type : binaire
+* Sous-Type : Numerique
 * Nom : le nom que vous voulez lui donner. 
 
 ## Paramètres
@@ -11,26 +11,8 @@ Ce widget est paramétrable en voici les différents options
 ```css
 nom       Nom personnalisé du widget (par défaut le nom de la commande)
 taille    Taille en pixel (ex : 90)
-couleurp  Couleur de la poubelle quand elle est pleine / à sortir, par défaut : #017D37
-couleurv  Couleur de la poubelle quand elle est vide , par défaut : #4E5156
-couleurtp  Couleur des trait verticaux poubelle pleine, par défaut : #05481F
-couleurtv  Couleur des trait verticaux poubelle vide,  par défaut : #45484D
+couleur   Définit les couleurs de chaque poubelle à séparer par des virgules (ex : #4E5156,#E8C534,#5F4427,#017D37)
 ```
-
-#### Valeur des couleurs
-**Poubelle pleine couleur par défaut** 
-
-![Information des couleurs poubelle pleine](https://github.com/Desaydrone/jeedom_v4_widget/blob/master/widget_img/trash_bin/poubelle_pleine_couleur.png)
-
-**Poubelle vide**
-
-![Information des couleurs poubelle vide](https://github.com/Desaydrone/jeedom_v4_widget/blob/master/widget_img/trash_bin/poubelle_vide_couleur.png)
-
-Pour les couleurs vides vous pouvez mettre  **transparent** si vous ne voulez pas afficher de poubelle et uniquement l'afficher quand elle est pleine
-
-### Le fichier
-
-[Le contenu du widget](https://github.com/Desaydrone/jeedom_v4_widget/blob/master/dashboard/tarlak_trash_bin.html)
 
 ### Visuel
 
@@ -40,7 +22,6 @@ _Exemple de couleur_
 
 ```
 couleurp : #E8C534
-couleurtp : #D19D29
 ```
 
 ![Poubelle Jaune](https://github.com/Desaydrone/jeedom_v4_widget/blob/master/widget_img/trash_bin/poubelle_pleine_jaune.png)
@@ -49,7 +30,6 @@ couleurtp : #D19D29
 
 ```
 couleurp : #5F4427
-coueurtp : #6F5640
 ```
 
 ![Poubelle Marron](https://github.com/Desaydrone/jeedom_v4_widget/blob/master/widget_img/trash_bin/poubelle_pleine_marron.png)
@@ -58,7 +38,6 @@ coueurtp : #6F5640
 
 ```
 couleurp : #AA7788
-coueurtp : #AE929B
 ```
 
 ![Poubelle rose](https://github.com/Desaydrone/jeedom_v4_widget/blob/master/widget_img/trash_bin/poubelle_rose.png)
