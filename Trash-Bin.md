@@ -21,7 +21,7 @@ Chaque couleur saisie en paramètre va définir le nombre de "status" de poubell
 Ce qui donne au final
 
 | Valeur | Illustration|
-| :---: |-------------|
+| :---: | :---: |
 | 0 | ![Valeur 0](https://github.com/Desaydrone/jeedom_v4_widget/blob/master/widget_img/trash_bin/valeur00.png) |
 | 1 | ![Valeur 0](https://github.com/Desaydrone/jeedom_v4_widget/blob/master/widget_img/trash_bin/valeur01.png) |
 | 2 | ![Valeur 0](https://github.com/Desaydrone/jeedom_v4_widget/blob/master/widget_img/trash_bin/valeur02.png) |
