@@ -28,35 +28,10 @@ Ce qui donne au final
 | 3 | ![Valeur 0](https://github.com/Desaydrone/jeedom_v4_widget/blob/master/widget_img/trash_bin/valeur03.png) |
 | 4 | ![Valeur 0](https://github.com/Desaydrone/jeedom_v4_widget/blob/master/widget_img/trash_bin/valeur04.png) |
 
-### Visuel
-
-_Exemple de couleur_
-
-**Poubelle Jaune**
-
-```
-couleurp : #E8C534
-```
-
-![Poubelle Jaune](https://github.com/Desaydrone/jeedom_v4_widget/blob/master/widget_img/trash_bin/poubelle_pleine_jaune.png)
-
-**Poubelle Marron** 
-
-```
-couleurp : #5F4427
-```
-
-![Poubelle Marron](https://github.com/Desaydrone/jeedom_v4_widget/blob/master/widget_img/trash_bin/poubelle_pleine_marron.png)
-
-**Poubelle Rose**
-
-```
-couleurp : #AA7788
-```
-
-![Poubelle rose](https://github.com/Desaydrone/jeedom_v4_widget/blob/master/widget_img/trash_bin/poubelle_rose.png)
 
 #### Exemple de taille
 
-![100px par defaut](https://github.com/Desaydrone/jeedom_v4_widget/blob/master/widget_img/trash_bin/poubelle_100px.png) ![250px](https://github.com/Desaydrone/jeedom_v4_widget/blob/master/widget_img/trash_bin/poubelle_250px.png) ![300px](https://github.com/Desaydrone/jeedom_v4_widget/blob/master/widget_img/trash_bin/poubelle_300px.png)
+|Illustration|||
+|----|---|---|
+| ![100px par defaut](https://github.com/Desaydrone/jeedom_v4_widget/blob/master/widget_img/trash_bin/poubelle_100px.png) | ![250px](https://github.com/Desaydrone/jeedom_v4_widget/blob/master/widget_img/trash_bin/poubelle_250px.png) | ![300px](https://github.com/Desaydrone/jeedom_v4_widget/blob/master/widget_img/trash_bin/poubelle_300px.png) |
 
