@@ -28,6 +28,10 @@ Ce qui donne au final
 | 3 | ![Valeur 0](https://github.com/Desaydrone/jeedom_v4_widget/blob/master/widget_img/trash_bin/valeur03.png) |
 | 4 | ![Valeur 0](https://github.com/Desaydrone/jeedom_v4_widget/blob/master/widget_img/trash_bin/valeur04.png) |
 
+Et dans un scenario il suffit de changer la valeur de votre virtuel
+
+![Exemple de scenario](https://github.com/Desaydrone/jeedom_v4_widget/blob/master/widget_img/trash_bin/scenario.png)
+
 
 
 #### Couleur par défaut
