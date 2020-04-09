@@ -5,6 +5,13 @@ Pour l'installation des différents widget rien de plus simple, copier le code d
 * Sous-Type : binaire
 * Nom : le nom que vous voulez lui donner. 
 
+## Paramètres
+Ce widget est paramétrable en voici les différents options
+
+```
+blink : si valeur à 1 alors la pastille rouge ne clignotera plus
+```
+
 ### Le fichier
 
 [Le contenu du widget](https://github.com/Desaydrone/jeedom_v4_widget/blob/master/dashboard/tarlak_dot_binary_state.html)
