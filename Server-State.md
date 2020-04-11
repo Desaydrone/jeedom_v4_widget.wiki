@@ -5,6 +5,8 @@ Pour l'installation des différents widget rien de plus simple, copier le code d
 * Sous-Type : **Autre**
 * Nom : le nom que vous voulez lui donner. 
 
+Le fichier est disponible [ici](https://github.com/Desaydrone/jeedom_v4_widget/blob/master/dashboard/tarlak_server_state.html) 
+
 ## Paramètres
 Ce widget est paramétrable
 
