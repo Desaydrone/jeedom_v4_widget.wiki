@@ -12,3 +12,4 @@ Ce widget est paramétrable en voici les différents options
 server_type       paramètre obligatoire, permet de définir l’icône du serveur disponible ici : https://fontawesome.com/icons?d=gallery&m=free
 ```
 
+>ATTENTION : Le paramètre server_type est **OBLIGATOIRE**
