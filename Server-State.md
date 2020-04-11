@@ -1,3 +1,5 @@
+**ATTENTION WIDGET EN BETA**
+
 Pour l'installation des différents widget rien de plus simple, copier le code du widget et ensuite dans Jeedom via le menu outils -> widget vous cliquez sur l’icône **code** ensuite sur **nouveau** dans les champs vous choisissez :
 
 * Version : Dashboard
