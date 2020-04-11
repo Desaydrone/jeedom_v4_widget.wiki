@@ -12,5 +12,9 @@ Ce widget est paramétrable en voici les différents options
 server_type       paramètre obligatoire, permet de définir l’icône du serveur disponible ici : https://fontawesome.com/icons?d=gallery&m=free
 ```
 
-
 >ATTENTION : Le paramètre server_type est **OBLIGATOIRE**
+
+Seul une partie du nom de l'icône est à récupérer voir l'exemple ci dessous 
+
+![Nom d'icone a récuperer](https://github.com/Desaydrone/jeedom_v4_widget/blob/master/widget_img/server_state/04_nom_icone.png)
+
