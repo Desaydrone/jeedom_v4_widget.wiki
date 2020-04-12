@@ -22,7 +22,7 @@ Seul une partie du nom de l'icône est à récupérer voir l'exemple ci dessous
 
 ![Nom d'icone a récuperer](https://github.com/Desaydrone/jeedom_v4_widget/blob/master/widget_img/server_state/04_nom_icone.png)
 
-Ce widget est un peu particulier car c'est un widget multi-commande, c'est a dire qu'il assemble sur son affichage la valeur de plusieurs commande. Pour ce faire vous devez ajouter 3 commande à un virtuel comme sur l'exemple suivant, attention il faut bien donner au nom de chaque commande celle vu sur l'image. A savoir
+Ce widget est un peu particulier car c'est un widget multi-commande, c'est a dire qu'il assemble sur son affichage la valeur de plusieurs commande, pour chacune des commandes il faut penser à assigner le widget. Pour ce faire vous devez ajouter 3 commande à un virtuel comme sur l'exemple suivant, attention il faut bien donner au nom de chaque commande celle vu sur l'image. A savoir :
 
 ```
 server_name    Fourni le nom du serveur, via une commande, soit en toute lettre
@@ -31,6 +31,8 @@ server_ip      Fourni l'ip du serveur, via une commande, soit en toute lettre
 ```
 
 ![Exemple valeur virtual](https://github.com/Desaydrone/jeedom_v4_widget/blob/master/widget_img/server_state/01_virtuel.png)
+
+
 
 Il vous suffit ensuite d'appliqué le widget à toute les commandes, pour le paramètre il suffit de le mettre sur la première commande, cela suffit
 
