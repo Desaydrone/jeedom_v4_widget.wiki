@@ -14,6 +14,11 @@ Ce widget est paramétrable
 
 ```
 server_type       paramètre obligatoire, permet de définir l’icône du serveur disponible ici : https://fontawesome.com/icons?d=gallery&m=free
+couleurOnline     Couleur du mot ONLINE n'affecte pas l'icone
+couleurOffline    Couleur du mot OFFLINE, affecte aussi l'icone
+couleurIntitule   Couleur des intitulés de ligne et de l'adresse ip
+couleurNomServeur Couleur du nom du serveur. Egalement de l'icone lorsque le serveur est ONLINE
+couleurFond       Couleur de fond
 ```
 
 >ATTENTION : Le paramètre server_type est **OBLIGATOIRE**
