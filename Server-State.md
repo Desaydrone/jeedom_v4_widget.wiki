@@ -21,6 +21,10 @@ couleurNomServeur Couleur du nom du serveur. Egalement de l'icone lorsque le ser
 couleurFond       Couleur de fond
 ```
 
+Exemple de paramètres:
+
+![Exemple de paramètre](https://github.com/Desaydrone/jeedom_v4_widget/blob/master/widget_img/server_state/05_exemple_parametre.png)
+
 >ATTENTION : Le paramètre server_type est **OBLIGATOIRE**
 
 Seul une partie du nom de l'icône est à récupérer voir l'exemple ci dessous 
