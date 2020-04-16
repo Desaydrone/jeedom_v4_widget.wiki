@@ -24,7 +24,7 @@ server_ip      Fourni l'ip du serveur, via une commande, soit en toute lettre
 Il vous suffit ensuite d'appliqué le widget à toute les commandes, pour le paramètre il suffit de le mettre sur la première commande, cela suffit
 
 ## Paramètres
-Ce widget est paramétrable
+Ce widget est paramétrable, attention le changement de couleur sur un seul widget affectera tout les autres présent sur votre interface. Je réfléchit encore à la possibilité ou non de gérer cela.
 
 ```
 server_type       paramètre obligatoire, permet de définir l’icône du serveur disponible ici : https://fontawesome.com/icons?d=gallery&m=free
