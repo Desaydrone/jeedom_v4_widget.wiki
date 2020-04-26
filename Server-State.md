@@ -9,6 +9,11 @@ Pour l'installation des différents widget rien de plus simple, copier le code d
 
 Le fichier est disponible [ici](https://github.com/Desaydrone/jeedom_v4_widget/blob/master/dashboard/tarlak_server_state.html) 
 
+# Prérequis
+
+Deux plugin sont nécessaires : 
+* Virtuel (pour assembler les différents widget)
+* Network (pour pinger vos serveur)
 
 
 Ce widget est un peu particulier car c'est un widget multi-commande, c'est a dire qu'il assemble sur son affichage la valeur de plusieurs commande, pour chacune des commandes il faut penser à assigner le widget. Pour ce faire vous devez ajouter 3 commande à un virtuel comme sur l'exemple suivant, attention il faut bien donner au nom de chaque commande celle vu sur l'image. A savoir :
