@@ -5,6 +5,7 @@ Pour l'installation des différents widget rien de plus simple, copier le code d
 * Sous-Type : Numérique
 * Nom : le nom que vous voulez lui donner. 
 
+Le fichier est disponible [ici](https://github.com/Desaydrone/jeedom_v4_widget/blob/master/dashboard/tarlak_dot_binary_state.html)
 
 ![Parametre niveau batterie jeedom](https://github.com/Desaydrone/jeedom_v4_widget/blob/master/widget_img/battery_state/config_jeedom_battery.png)
 
