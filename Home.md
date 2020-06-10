@@ -14,7 +14,7 @@ Les différents widgets sont disponibles ici : https://github.com/Desaydrone/jee
 1. [Multi Progress Bar](https://github.com/Desaydrone/jeedom_v4_widget/wiki/Multi-Progress-Bar) (3 progress bar différentes dans un même widget)
 1. [Temp State](https://github.com/Desaydrone/jeedom_v4_widget/wiki/Temperature-state) (état température)
 1. [Trash Bin](https://github.com/Desaydrone/jeedom_v4_widget/wiki/Trash-Bin) (pour la gestion de vos poubelles)
-
+1. [Server State](https://github.com/Desaydrone/jeedom_v4_widget/wiki/Server-State) (pour la gestion de vos serveur et leurs réponses aux ping)
 
 ### Application d'un widget
 
