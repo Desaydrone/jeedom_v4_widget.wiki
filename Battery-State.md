@@ -7,8 +7,6 @@ Pour l'installation des différents widget rien de plus simple, copier le code d
 
 Le fichier est disponible [ici](https://github.com/Desaydrone/jeedom_v4_widget/blob/master/dashboard/tarlak_battery_state.html)
 
-![Parametre niveau batterie jeedom](https://github.com/Desaydrone/jeedom_v4_widget/blob/master/widget_img/battery_state/config_jeedom_battery.png)
-
 Vous pouvez également modifier les couleurs assez facilement dans la section suivante, 
 
 ```
